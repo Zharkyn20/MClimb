@@ -1,0 +1,77 @@
+# ===== Unity / General =====
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Unity build/generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Pp]ackage[Cc]ache/
+/[Pp]ackages/manifest.json.meta
+
+# Visual Studio / Rider / JetBrains
+.vs/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.pidb
+*.unityproj
+*.TMP
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Generated build artifacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.ipa
+*.exe
+*.dll
+*.so
+*.dylib
+*.bundle
+*.app
+*.log
+
+# Crash/Profiler dumps
+sysinfo.txt
+*.stacktrace
+*.crash
+*.dmp
+
+# TextMesh Pro
+/[Aa]ssets/TextMesh Pro/
+![Aa]ssets/TextMesh Pro/Resources/**
+
+# Collaborate
+/[Aa]ssets/UnityCollaborate/**
+
+# Addressables generated data
+/[Aa]ssets/AddressableAssetsData/**
+/[Aa]ssets/StreamingAssets/**
+
+# Rider auto-save/cache
+/[Aa]ssets/Plugins/Editor/JetBrains/**
+
+# Build reports
+/[Aa]ssets/BuildReports/**
+
+# Local settings
+*.local
+*.orig
+*.bak
+*.tmp
+*.swp
+

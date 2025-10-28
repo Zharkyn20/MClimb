@@ -1,0 +1,6 @@
+* text=auto
+
+*.cs diff=csharp
+*.shader diff
+*.meta text eol=lf
+
